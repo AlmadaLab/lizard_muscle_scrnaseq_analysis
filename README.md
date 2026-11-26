@@ -1,4 +1,4 @@
-# Singe-Cell RNA Sequencing of Muscle-Associated Cells in the Tail and Quadriceps in the Highly Regenerative Green Anole Lizard
+# Singe-Cell RNA Sequencing of Muscle-Associated Cells in the Tail and Quadriceps of the Highly Regenerative Green Anole Lizard
 
 Difei Zhu, Kartik Soni, Jisun Chin, Thomas P. Lozito, Albert E. Almada
 
